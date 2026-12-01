@@ -28,7 +28,7 @@ Dataset source: [UCI Heart Disease Dataset](https://archive.ics.uci.edu/dataset/
 - Scikit-learn
 
 ## Google Colab Notebook
-https://colab.research.google.com/drive/1Cw_rOmiSAVdnzCaoe3Beoxj8Lfy6A8vn?usp=sharing
+[https://colab.research.google.com/drive/1Cw_rOmiSAVdnzCaoe3Beoxj8Lfy6A8vn?usp=sharing](https://colab.research.google.com/drive/1Cw_rOmiSAVdnzCaoe3Beoxj8Lfy6A8vn#scrollTo=dWjaNsdIAdue)
 
 ## Project Report
 https://github.com/AyaKhaled22/ML_Project/blob/main/project_report.pdf
